@@ -1,0 +1,8 @@
+{
+    "values": [{
+        "id": "snow:slow_tick",
+        "required": true
+    }, {
+        "id": "utility:load"
+    }]
+}

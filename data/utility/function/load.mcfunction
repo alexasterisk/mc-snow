@@ -1,0 +1,15 @@
+scoreboard objectives add utility.player_yaw dummy "Player Yaw"
+scoreboard objectives add utility.player_pitch dummy "Player Pitch"
+scoreboard objectives add utility.old_player_x dummy "Old Player X"
+scoreboard objectives add utility.old_player_y dummy "Old Player Y"
+scoreboard objectives add utility.old_player_z dummy "Old Player Z"
+scoreboard objectives add utility.new_player_x dummy "New Player X"
+scoreboard objectives add utility.new_player_y dummy "New Player Y"
+scoreboard objectives add utility.new_player_z dummy "New Player Z"
+scoreboard objectives add utility.player_motion_x dummy "Player Motion X"
+scoreboard objectives add utility.player_motion_y dummy "Player Motion Y"
+scoreboard objectives add utility.player_motion_z dummy "Player Motion Z"
+scoreboard objectives add utility.player_motion dummy "Player Motion"
+scoreboard objectives add utility.player_rotation dummy "Player Rotation"
+
+function utility:motion/tick
